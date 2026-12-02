@@ -10,7 +10,7 @@
 
 ## 📖 **使用说明**
 
-|  | <img src="logo/flightmap-lockup.svg" height="80" alt="航线地图 · Flight Maps"> | <img src="logo/round_trip_planner-lockup.svg" height="80" alt="往返规划器 · Round Trip Planners"> |
+|  | <img src="logo/flightmap-lockup.svg" height="90" alt="航线地图 · Flight Maps"> | <img src="logo/round_trip_planner-lockup.svg" height="90" alt="往返规划器 · Round Trip Planners"> |
 | :--- | :---: | :---: |
 | **1. 选择产品** | 叠加产品图层，自行规划多段行程 ![HNA666](logo/guide/HNA666.svg) ![HNA2666](logo/guide/HNA2666.svg) ![HNA66666](logo/guide/HNA66666.svg) ![GJ499](logo/guide/GJ499.svg) | 选择一个产品，查询周末或请假出行的往返方案 ![HNA666](logo/guide/HNA666.svg) ![HNA2666](logo/guide/HNA2666.svg) |
 | **2. 查看流程** | 选择机场 | 选择出发城市 |
